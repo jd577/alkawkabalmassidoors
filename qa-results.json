@@ -1,0 +1,1458 @@
+[
+  {
+    "id": "CH-LOAD-index.html",
+    "area": "Loading",
+    "scenario": "Load index.html",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-LOAD-about.html",
+    "area": "Loading",
+    "scenario": "Load about.html",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-LOAD-doors.html",
+    "area": "Loading",
+    "scenario": "Load doors.html",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-LOAD-contact.html",
+    "area": "Loading",
+    "scenario": "Load contact.html",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-CONSOLE",
+    "area": "Browser console",
+    "scenario": "No console/page errors on all four pages",
+    "expected": "No errors",
+    "actual": "No errors",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-NETWORK",
+    "area": "Network",
+    "scenario": "No failed local requests on all four pages",
+    "expected": "No failed requests",
+    "actual": "No failed requests",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-NAV-Home",
+    "area": "Navigation",
+    "scenario": "Navigation link Home",
+    "expected": "index.html",
+    "actual": "index.html",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-NAV-About Us",
+    "area": "Navigation",
+    "scenario": "Navigation link About Us",
+    "expected": "about.html",
+    "actual": "about.html",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-NAV-Our Doors",
+    "area": "Navigation",
+    "scenario": "Navigation link Our Doors",
+    "expected": "doors.html",
+    "actual": "doors.html",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-NAV-Contact Us",
+    "area": "Navigation",
+    "scenario": "Navigation link Contact Us",
+    "expected": "contact.html",
+    "actual": "contact.html",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-LOGO-HREF",
+    "area": "Navigation",
+    "scenario": "Logo returns to homepage",
+    "expected": "index.html",
+    "actual": "index.html",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-NAV-CLICK",
+    "area": "Navigation",
+    "scenario": "Click Our Doors navigation",
+    "expected": "doors.html loaded",
+    "actual": "http://127.0.0.1:8080/doors.html",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-CURRENT",
+    "area": "Navigation",
+    "scenario": "Active page marked with aria-current",
+    "expected": "Our Doors",
+    "actual": "OUR DOORS",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FOOTER-LINKS",
+    "area": "Navigation",
+    "scenario": "Footer contains all four page links",
+    "expected": "Home, About, Doors, Contact present",
+    "actual": "index.html, about.html, doors.html, contact.html",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-PRODUCT-COUNT",
+    "area": "Products",
+    "scenario": "Product catalogue displays eight products",
+    "expected": "8",
+    "actual": "8",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-PROD-1",
+    "area": "Products",
+    "scenario": "Product 1 name and price",
+    "expected": "Cast Aluminum Door / AED 1,200 per square meter",
+    "actual": "Cast Aluminum Door / AED 1,200 per square meter",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-PROD-2",
+    "area": "Products",
+    "scenario": "Product 2 name and price",
+    "expected": "WPC Doors (Simple) / AED 1,200",
+    "actual": "WPC Doors (Simple) / AED 1,200",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-PROD-3",
+    "area": "Products",
+    "scenario": "Product 3 name and price",
+    "expected": "WPC Doors (Long Sheet Both Sides) / AED 1,300",
+    "actual": "WPC Doors (Long Sheet Both Sides) / AED 1,300",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-PROD-4",
+    "area": "Products",
+    "scenario": "Product 4 name and price",
+    "expected": "Simple Aluminum Door / AED 900",
+    "actual": "Simple Aluminum Door / AED 900",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-PROD-5",
+    "area": "Products",
+    "scenario": "Product 5 name and price",
+    "expected": "Folding Door / AED 1,800",
+    "actual": "Folding Door / AED 1,800",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-PROD-6",
+    "area": "Products",
+    "scenario": "Product 6 name and price",
+    "expected": "Hidden Door / AED 2,500",
+    "actual": "Hidden Door / AED 2,500",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-PROD-7",
+    "area": "Products",
+    "scenario": "Product 7 name and price",
+    "expected": "Sliding Door Single / AED 1,800",
+    "actual": "Sliding Door Single / AED 1,800",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-PROD-8",
+    "area": "Products",
+    "scenario": "Product 8 name and price",
+    "expected": "Sliding Door Double / AED 3,000",
+    "actual": "Sliding Door Double / AED 3,000",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-PROD-IMAGES",
+    "area": "Images",
+    "scenario": "All eight product images load with meaningful alt text",
+    "expected": "8 loaded with alt",
+    "actual": "8 loaded, 8 with alt",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-1",
+    "area": "WhatsApp",
+    "scenario": "Product 1 inquiry message names the product",
+    "expected": "Contains Cast Aluminum Door",
+    "actual": "Hello, I am interested in your Cast Aluminum Door. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-QUOTE-1",
+    "area": "Products",
+    "scenario": "Product 1 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-2",
+    "area": "WhatsApp",
+    "scenario": "Product 2 inquiry message names the product",
+    "expected": "Contains WPC Doors (Simple)",
+    "actual": "Hello, I am interested in your WPC Doors (Simple). Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-QUOTE-2",
+    "area": "Products",
+    "scenario": "Product 2 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-3",
+    "area": "WhatsApp",
+    "scenario": "Product 3 inquiry message names the product",
+    "expected": "Contains WPC Doors (Long Sheet Both Sides)",
+    "actual": "Hello, I am interested in your WPC Doors (Long Sheet Both Sides). Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-QUOTE-3",
+    "area": "Products",
+    "scenario": "Product 3 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-4",
+    "area": "WhatsApp",
+    "scenario": "Product 4 inquiry message names the product",
+    "expected": "Contains Simple Aluminum Door",
+    "actual": "Hello, I am interested in your Simple Aluminum Door. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-QUOTE-4",
+    "area": "Products",
+    "scenario": "Product 4 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-5",
+    "area": "WhatsApp",
+    "scenario": "Product 5 inquiry message names the product",
+    "expected": "Contains Folding Door",
+    "actual": "Hello, I am interested in your Folding Door. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-QUOTE-5",
+    "area": "Products",
+    "scenario": "Product 5 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-6",
+    "area": "WhatsApp",
+    "scenario": "Product 6 inquiry message names the product",
+    "expected": "Contains Hidden Door",
+    "actual": "Hello, I am interested in your Hidden Door. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-QUOTE-6",
+    "area": "Products",
+    "scenario": "Product 6 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-7",
+    "area": "WhatsApp",
+    "scenario": "Product 7 inquiry message names the product",
+    "expected": "Contains Sliding Door Single",
+    "actual": "Hello, I am interested in your Sliding Door Single. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-QUOTE-7",
+    "area": "Products",
+    "scenario": "Product 7 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-8",
+    "area": "WhatsApp",
+    "scenario": "Product 8 inquiry message names the product",
+    "expected": "Contains Sliding Door Double",
+    "actual": "Hello, I am interested in your Sliding Door Double. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-QUOTE-8",
+    "area": "Products",
+    "scenario": "Product 8 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-DIALOG-OPEN",
+    "area": "Products",
+    "scenario": "View Details opens product dialog",
+    "expected": "Dialog visible with correct title",
+    "actual": "True / Cast Aluminum Door",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-DIALOG-CLOSE",
+    "area": "Products",
+    "scenario": "Dialog close button works",
+    "expected": "Dialog hidden",
+    "actual": "False",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-CLICK",
+    "area": "WhatsApp",
+    "scenario": "Clicking product inquiry opens correct WhatsApp URL",
+    "expected": "https://wa.me/971582360038?text=...Cast Aluminum Door...",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20am%20interested%20in%20your%20Cast%20Aluminum%20Door.%20Please%20share%20",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FEATURED",
+    "area": "Home",
+    "scenario": "Homepage featured products render",
+    "expected": "4 cards with details and quote buttons",
+    "actual": "4",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-EMAIL-LINK",
+    "area": "Contact",
+    "scenario": "Email button uses official email",
+    "expected": "mailto:shahryarrafaqat87@gmail.com",
+    "actual": "mailto:shahryarrafaqat87@gmail.com",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-WA-LINK",
+    "area": "Contact",
+    "scenario": "WhatsApp button uses supplied number",
+    "expected": "https://wa.me/971582360038",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%20to%20discuss%20my%20door%20requirements.%20Please%20share%20more%20information.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-DROPDOWN",
+    "area": "Forms",
+    "scenario": "Door Category dropdown contains all eight categories",
+    "expected": "8 categories + placeholder",
+    "actual": "9 options",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-EMPTY",
+    "area": "Forms",
+    "scenario": "Empty submission shows required-field errors",
+    "expected": "5 errors, result hidden",
+    "actual": "5 errors, hidden=True",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-EMAIL",
+    "area": "Forms",
+    "scenario": "Invalid email is rejected",
+    "expected": "Email error shown",
+    "actual": "Please enter a valid email address.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-MISSING-full-name",
+    "area": "Forms",
+    "scenario": "Missing full-name is rejected",
+    "expected": "Field-specific error shown",
+    "actual": "Please enter your full name.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-MISSING-phone-number",
+    "area": "Forms",
+    "scenario": "Missing phone-number is rejected",
+    "expected": "Field-specific error shown",
+    "actual": "Please enter your phone number.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-MISSING-door-category",
+    "area": "Forms",
+    "scenario": "Missing door-category is rejected",
+    "expected": "Field-specific error shown",
+    "actual": "Please choose a door category.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-MISSING-message",
+    "area": "Forms",
+    "scenario": "Missing message is rejected",
+    "expected": "Field-specific error shown",
+    "actual": "Please enter your message.",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-LONG",
+    "area": "Forms",
+    "scenario": "Very long message is limited",
+    "expected": "1200 / 1200",
+    "actual": "1200 / 1200",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-SPECIAL",
+    "area": "Forms",
+    "scenario": "Special characters preserved in prepared message",
+    "expected": "Exact text in preview",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-RESULT",
+    "area": "Forms",
+    "scenario": "Prepared inquiry offers WhatsApp and email hand-off",
+    "expected": "Both links correct, no fake success",
+    "actual": "wa=True, mail=True, status=Your inquiry is ready. Open it in WhatsApp or your email app",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-FORM-ENCODE",
+    "area": "Forms",
+    "scenario": "WhatsApp inquiry URL is URL-encoded",
+    "expected": "Encoded text with % tokens",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20my%20name%20is%20Ahmed%20Khan.%0AI%20would%20li",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-MOBILE-INIT",
+    "area": "Responsive",
+    "scenario": "Mobile navigation initially closed",
+    "expected": "Hidden / aria-expanded=false",
+    "actual": "False / false",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-MOBILE-OPEN",
+    "area": "Responsive",
+    "scenario": "Mobile navigation opens",
+    "expected": "Visible / aria-expanded=true",
+    "actual": "True / true",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-MOBILE-ESC",
+    "area": "Responsive",
+    "scenario": "Escape closes mobile navigation",
+    "expected": "Hidden / aria-expanded=false",
+    "actual": "False / false",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-MOBILE-LINK",
+    "area": "Responsive",
+    "scenario": "Mobile menu link navigates and closes menu",
+    "expected": "about.html loaded, menu closed",
+    "actual": "http://127.0.0.1:8080/about.html, False",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-320-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 320px has no horizontal overflow",
+    "expected": "scrollWidth <= 320",
+    "actual": "320",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-320-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 320px has no horizontal overflow",
+    "expected": "scrollWidth <= 320",
+    "actual": "320",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-320-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 320px has no horizontal overflow",
+    "expected": "scrollWidth <= 320",
+    "actual": "320",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-320-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 320px has no horizontal overflow",
+    "expected": "scrollWidth <= 320",
+    "actual": "320",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-375-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 375px has no horizontal overflow",
+    "expected": "scrollWidth <= 375",
+    "actual": "375",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-375-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 375px has no horizontal overflow",
+    "expected": "scrollWidth <= 375",
+    "actual": "375",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-375-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 375px has no horizontal overflow",
+    "expected": "scrollWidth <= 375",
+    "actual": "375",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-375-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 375px has no horizontal overflow",
+    "expected": "scrollWidth <= 375",
+    "actual": "375",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-425-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 425px has no horizontal overflow",
+    "expected": "scrollWidth <= 425",
+    "actual": "425",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-425-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 425px has no horizontal overflow",
+    "expected": "scrollWidth <= 425",
+    "actual": "425",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-425-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 425px has no horizontal overflow",
+    "expected": "scrollWidth <= 425",
+    "actual": "425",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-425-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 425px has no horizontal overflow",
+    "expected": "scrollWidth <= 425",
+    "actual": "425",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-768-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 768px has no horizontal overflow",
+    "expected": "scrollWidth <= 768",
+    "actual": "768",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-768-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 768px has no horizontal overflow",
+    "expected": "scrollWidth <= 768",
+    "actual": "768",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-768-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 768px has no horizontal overflow",
+    "expected": "scrollWidth <= 768",
+    "actual": "768",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-768-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 768px has no horizontal overflow",
+    "expected": "scrollWidth <= 768",
+    "actual": "768",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1024-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 1024px has no horizontal overflow",
+    "expected": "scrollWidth <= 1024",
+    "actual": "1024",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1024-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 1024px has no horizontal overflow",
+    "expected": "scrollWidth <= 1024",
+    "actual": "1024",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1024-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 1024px has no horizontal overflow",
+    "expected": "scrollWidth <= 1024",
+    "actual": "1024",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1024-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 1024px has no horizontal overflow",
+    "expected": "scrollWidth <= 1024",
+    "actual": "1024",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1366-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 1366px has no horizontal overflow",
+    "expected": "scrollWidth <= 1366",
+    "actual": "1366",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1366-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 1366px has no horizontal overflow",
+    "expected": "scrollWidth <= 1366",
+    "actual": "1366",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1366-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 1366px has no horizontal overflow",
+    "expected": "scrollWidth <= 1366",
+    "actual": "1366",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1366-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 1366px has no horizontal overflow",
+    "expected": "scrollWidth <= 1366",
+    "actual": "1366",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1920-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 1920px has no horizontal overflow",
+    "expected": "scrollWidth <= 1920",
+    "actual": "1920",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1920-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 1920px has no horizontal overflow",
+    "expected": "scrollWidth <= 1920",
+    "actual": "1920",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1920-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 1920px has no horizontal overflow",
+    "expected": "scrollWidth <= 1920",
+    "actual": "1920",
+    "status": "PASS"
+  },
+  {
+    "id": "CH-RESP-1920-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 1920px has no horizontal overflow",
+    "expected": "scrollWidth <= 1920",
+    "actual": "1920",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-LOAD-index.html",
+    "area": "Loading",
+    "scenario": "Load index.html",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-LOAD-about.html",
+    "area": "Loading",
+    "scenario": "Load about.html",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-LOAD-doors.html",
+    "area": "Loading",
+    "scenario": "Load doors.html",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-LOAD-contact.html",
+    "area": "Loading",
+    "scenario": "Load contact.html",
+    "expected": "HTTP 200",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-CONSOLE",
+    "area": "Browser console",
+    "scenario": "No console/page errors on all four pages",
+    "expected": "No errors",
+    "actual": "No errors",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-NETWORK",
+    "area": "Network",
+    "scenario": "No failed local requests on all four pages",
+    "expected": "No failed requests",
+    "actual": "No failed requests",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-NAV-Home",
+    "area": "Navigation",
+    "scenario": "Navigation link Home",
+    "expected": "index.html",
+    "actual": "index.html",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-NAV-About Us",
+    "area": "Navigation",
+    "scenario": "Navigation link About Us",
+    "expected": "about.html",
+    "actual": "about.html",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-NAV-Our Doors",
+    "area": "Navigation",
+    "scenario": "Navigation link Our Doors",
+    "expected": "doors.html",
+    "actual": "doors.html",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-NAV-Contact Us",
+    "area": "Navigation",
+    "scenario": "Navigation link Contact Us",
+    "expected": "contact.html",
+    "actual": "contact.html",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-LOGO-HREF",
+    "area": "Navigation",
+    "scenario": "Logo returns to homepage",
+    "expected": "index.html",
+    "actual": "index.html",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-NAV-CLICK",
+    "area": "Navigation",
+    "scenario": "Click Our Doors navigation",
+    "expected": "doors.html loaded",
+    "actual": "http://127.0.0.1:8080/doors.html",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-CURRENT",
+    "area": "Navigation",
+    "scenario": "Active page marked with aria-current",
+    "expected": "Our Doors",
+    "actual": "OUR DOORS",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FOOTER-LINKS",
+    "area": "Navigation",
+    "scenario": "Footer contains all four page links",
+    "expected": "Home, About, Doors, Contact present",
+    "actual": "index.html, about.html, doors.html, contact.html",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-PRODUCT-COUNT",
+    "area": "Products",
+    "scenario": "Product catalogue displays eight products",
+    "expected": "8",
+    "actual": "8",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-PROD-1",
+    "area": "Products",
+    "scenario": "Product 1 name and price",
+    "expected": "Cast Aluminum Door / AED 1,200 per square meter",
+    "actual": "Cast Aluminum Door / AED 1,200 per square meter",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-PROD-2",
+    "area": "Products",
+    "scenario": "Product 2 name and price",
+    "expected": "WPC Doors (Simple) / AED 1,200",
+    "actual": "WPC Doors (Simple) / AED 1,200",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-PROD-3",
+    "area": "Products",
+    "scenario": "Product 3 name and price",
+    "expected": "WPC Doors (Long Sheet Both Sides) / AED 1,300",
+    "actual": "WPC Doors (Long Sheet Both Sides) / AED 1,300",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-PROD-4",
+    "area": "Products",
+    "scenario": "Product 4 name and price",
+    "expected": "Simple Aluminum Door / AED 900",
+    "actual": "Simple Aluminum Door / AED 900",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-PROD-5",
+    "area": "Products",
+    "scenario": "Product 5 name and price",
+    "expected": "Folding Door / AED 1,800",
+    "actual": "Folding Door / AED 1,800",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-PROD-6",
+    "area": "Products",
+    "scenario": "Product 6 name and price",
+    "expected": "Hidden Door / AED 2,500",
+    "actual": "Hidden Door / AED 2,500",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-PROD-7",
+    "area": "Products",
+    "scenario": "Product 7 name and price",
+    "expected": "Sliding Door Single / AED 1,800",
+    "actual": "Sliding Door Single / AED 1,800",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-PROD-8",
+    "area": "Products",
+    "scenario": "Product 8 name and price",
+    "expected": "Sliding Door Double / AED 3,000",
+    "actual": "Sliding Door Double / AED 3,000",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-PROD-IMAGES",
+    "area": "Images",
+    "scenario": "All eight product images load with meaningful alt text",
+    "expected": "8 loaded with alt",
+    "actual": "8 loaded, 8 with alt",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-1",
+    "area": "WhatsApp",
+    "scenario": "Product 1 inquiry message names the product",
+    "expected": "Contains Cast Aluminum Door",
+    "actual": "Hello, I am interested in your Cast Aluminum Door. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-QUOTE-1",
+    "area": "Products",
+    "scenario": "Product 1 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-2",
+    "area": "WhatsApp",
+    "scenario": "Product 2 inquiry message names the product",
+    "expected": "Contains WPC Doors (Simple)",
+    "actual": "Hello, I am interested in your WPC Doors (Simple). Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-QUOTE-2",
+    "area": "Products",
+    "scenario": "Product 2 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-3",
+    "area": "WhatsApp",
+    "scenario": "Product 3 inquiry message names the product",
+    "expected": "Contains WPC Doors (Long Sheet Both Sides)",
+    "actual": "Hello, I am interested in your WPC Doors (Long Sheet Both Sides). Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-QUOTE-3",
+    "area": "Products",
+    "scenario": "Product 3 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-4",
+    "area": "WhatsApp",
+    "scenario": "Product 4 inquiry message names the product",
+    "expected": "Contains Simple Aluminum Door",
+    "actual": "Hello, I am interested in your Simple Aluminum Door. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-QUOTE-4",
+    "area": "Products",
+    "scenario": "Product 4 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-5",
+    "area": "WhatsApp",
+    "scenario": "Product 5 inquiry message names the product",
+    "expected": "Contains Folding Door",
+    "actual": "Hello, I am interested in your Folding Door. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-QUOTE-5",
+    "area": "Products",
+    "scenario": "Product 5 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-6",
+    "area": "WhatsApp",
+    "scenario": "Product 6 inquiry message names the product",
+    "expected": "Contains Hidden Door",
+    "actual": "Hello, I am interested in your Hidden Door. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-QUOTE-6",
+    "area": "Products",
+    "scenario": "Product 6 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-7",
+    "area": "WhatsApp",
+    "scenario": "Product 7 inquiry message names the product",
+    "expected": "Contains Sliding Door Single",
+    "actual": "Hello, I am interested in your Sliding Door Single. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-QUOTE-7",
+    "area": "Products",
+    "scenario": "Product 7 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-8",
+    "area": "WhatsApp",
+    "scenario": "Product 8 inquiry message names the product",
+    "expected": "Contains Sliding Door Double",
+    "actual": "Hello, I am interested in your Sliding Door Double. Please share more details and quotation information.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-QUOTE-8",
+    "area": "Products",
+    "scenario": "Product 8 Request a Quote link",
+    "expected": "Encoded WhatsApp quote link",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-DIALOG-OPEN",
+    "area": "Products",
+    "scenario": "View Details opens product dialog",
+    "expected": "Dialog visible with correct title",
+    "actual": "True / Cast Aluminum Door",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-DIALOG-CLOSE",
+    "area": "Products",
+    "scenario": "Dialog close button works",
+    "expected": "Dialog hidden",
+    "actual": "False",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-CLICK",
+    "area": "WhatsApp",
+    "scenario": "Clicking product inquiry opens correct WhatsApp URL",
+    "expected": "https://wa.me/971582360038?text=...Cast Aluminum Door...",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20am%20interested%20in%20your%20Cast%20Aluminum%20Door.%20Please%20share%20",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FEATURED",
+    "area": "Home",
+    "scenario": "Homepage featured products render",
+    "expected": "4 cards with details and quote buttons",
+    "actual": "4",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-EMAIL-LINK",
+    "area": "Contact",
+    "scenario": "Email button uses official email",
+    "expected": "mailto:shahryarrafaqat87@gmail.com",
+    "actual": "mailto:shahryarrafaqat87@gmail.com",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-WA-LINK",
+    "area": "Contact",
+    "scenario": "WhatsApp button uses supplied number",
+    "expected": "https://wa.me/971582360038",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20I%20would%20like%20to%20discuss%20my%20door%20requirements.%20Please%20share%20more%20information.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-DROPDOWN",
+    "area": "Forms",
+    "scenario": "Door Category dropdown contains all eight categories",
+    "expected": "8 categories + placeholder",
+    "actual": "9 options",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-EMPTY",
+    "area": "Forms",
+    "scenario": "Empty submission shows required-field errors",
+    "expected": "5 errors, result hidden",
+    "actual": "5 errors, hidden=True",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-EMAIL",
+    "area": "Forms",
+    "scenario": "Invalid email is rejected",
+    "expected": "Email error shown",
+    "actual": "Please enter a valid email address.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-MISSING-full-name",
+    "area": "Forms",
+    "scenario": "Missing full-name is rejected",
+    "expected": "Field-specific error shown",
+    "actual": "Please enter your full name.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-MISSING-phone-number",
+    "area": "Forms",
+    "scenario": "Missing phone-number is rejected",
+    "expected": "Field-specific error shown",
+    "actual": "Please enter your phone number.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-MISSING-door-category",
+    "area": "Forms",
+    "scenario": "Missing door-category is rejected",
+    "expected": "Field-specific error shown",
+    "actual": "Please choose a door category.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-MISSING-message",
+    "area": "Forms",
+    "scenario": "Missing message is rejected",
+    "expected": "Field-specific error shown",
+    "actual": "Please enter your message.",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-LONG",
+    "area": "Forms",
+    "scenario": "Very long message is limited",
+    "expected": "1200 / 1200",
+    "actual": "1200 / 1200",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-SPECIAL",
+    "area": "Forms",
+    "scenario": "Special characters preserved in prepared message",
+    "expected": "Exact text in preview",
+    "actual": true,
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-RESULT",
+    "area": "Forms",
+    "scenario": "Prepared inquiry offers WhatsApp and email hand-off",
+    "expected": "Both links correct, no fake success",
+    "actual": "wa=True, mail=True, status=Your inquiry is ready. Open it in WhatsApp or your email app",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-FORM-ENCODE",
+    "area": "Forms",
+    "scenario": "WhatsApp inquiry URL is URL-encoded",
+    "expected": "Encoded text with % tokens",
+    "actual": "https://wa.me/971582360038?text=Hello%2C%20my%20name%20is%20Ahmed%20Khan.%0AI%20would%20li",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-MOBILE-INIT",
+    "area": "Responsive",
+    "scenario": "Mobile navigation initially closed",
+    "expected": "Hidden / aria-expanded=false",
+    "actual": "False / false",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-MOBILE-OPEN",
+    "area": "Responsive",
+    "scenario": "Mobile navigation opens",
+    "expected": "Visible / aria-expanded=true",
+    "actual": "True / true",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-MOBILE-ESC",
+    "area": "Responsive",
+    "scenario": "Escape closes mobile navigation",
+    "expected": "Hidden / aria-expanded=false",
+    "actual": "False / false",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-MOBILE-LINK",
+    "area": "Responsive",
+    "scenario": "Mobile menu link navigates and closes menu",
+    "expected": "about.html loaded, menu closed",
+    "actual": "http://127.0.0.1:8080/about.html, False",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-320-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 320px has no horizontal overflow",
+    "expected": "scrollWidth <= 320",
+    "actual": "320",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-320-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 320px has no horizontal overflow",
+    "expected": "scrollWidth <= 320",
+    "actual": "320",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-320-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 320px has no horizontal overflow",
+    "expected": "scrollWidth <= 320",
+    "actual": "320",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-320-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 320px has no horizontal overflow",
+    "expected": "scrollWidth <= 320",
+    "actual": "320",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-375-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 375px has no horizontal overflow",
+    "expected": "scrollWidth <= 375",
+    "actual": "375",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-375-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 375px has no horizontal overflow",
+    "expected": "scrollWidth <= 375",
+    "actual": "375",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-375-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 375px has no horizontal overflow",
+    "expected": "scrollWidth <= 375",
+    "actual": "375",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-375-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 375px has no horizontal overflow",
+    "expected": "scrollWidth <= 375",
+    "actual": "375",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-425-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 425px has no horizontal overflow",
+    "expected": "scrollWidth <= 425",
+    "actual": "425",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-425-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 425px has no horizontal overflow",
+    "expected": "scrollWidth <= 425",
+    "actual": "425",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-425-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 425px has no horizontal overflow",
+    "expected": "scrollWidth <= 425",
+    "actual": "425",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-425-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 425px has no horizontal overflow",
+    "expected": "scrollWidth <= 425",
+    "actual": "425",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-768-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 768px has no horizontal overflow",
+    "expected": "scrollWidth <= 768",
+    "actual": "768",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-768-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 768px has no horizontal overflow",
+    "expected": "scrollWidth <= 768",
+    "actual": "768",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-768-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 768px has no horizontal overflow",
+    "expected": "scrollWidth <= 768",
+    "actual": "768",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-768-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 768px has no horizontal overflow",
+    "expected": "scrollWidth <= 768",
+    "actual": "768",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1024-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 1024px has no horizontal overflow",
+    "expected": "scrollWidth <= 1024",
+    "actual": "1024",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1024-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 1024px has no horizontal overflow",
+    "expected": "scrollWidth <= 1024",
+    "actual": "1024",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1024-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 1024px has no horizontal overflow",
+    "expected": "scrollWidth <= 1024",
+    "actual": "1024",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1024-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 1024px has no horizontal overflow",
+    "expected": "scrollWidth <= 1024",
+    "actual": "1024",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1366-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 1366px has no horizontal overflow",
+    "expected": "scrollWidth <= 1366",
+    "actual": "1366",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1366-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 1366px has no horizontal overflow",
+    "expected": "scrollWidth <= 1366",
+    "actual": "1366",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1366-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 1366px has no horizontal overflow",
+    "expected": "scrollWidth <= 1366",
+    "actual": "1366",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1366-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 1366px has no horizontal overflow",
+    "expected": "scrollWidth <= 1366",
+    "actual": "1366",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1920-index.html",
+    "area": "Responsive",
+    "scenario": "index.html at 1920px has no horizontal overflow",
+    "expected": "scrollWidth <= 1920",
+    "actual": "1920",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1920-about.html",
+    "area": "Responsive",
+    "scenario": "about.html at 1920px has no horizontal overflow",
+    "expected": "scrollWidth <= 1920",
+    "actual": "1920",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1920-doors.html",
+    "area": "Responsive",
+    "scenario": "doors.html at 1920px has no horizontal overflow",
+    "expected": "scrollWidth <= 1920",
+    "actual": "1920",
+    "status": "PASS"
+  },
+  {
+    "id": "FF-RESP-1920-contact.html",
+    "area": "Responsive",
+    "scenario": "contact.html at 1920px has no horizontal overflow",
+    "expected": "scrollWidth <= 1920",
+    "actual": "1920",
+    "status": "PASS"
+  },
+  {
+    "id": "DEP-CNAME",
+    "area": "Deployment",
+    "scenario": "/CNAME served correctly",
+    "expected": "HTTP 200 with expected content",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "DEP-ROBOTS",
+    "area": "Deployment",
+    "scenario": "/robots.txt served correctly",
+    "expected": "HTTP 200 with expected content",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "DEP-SITEMAP",
+    "area": "Deployment",
+    "scenario": "/sitemap.xml served correctly",
+    "expected": "HTTP 200 with expected content",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  },
+  {
+    "id": "DEP-FAVICON",
+    "area": "Deployment",
+    "scenario": "/favicon.ico served correctly",
+    "expected": "HTTP 200 with expected content",
+    "actual": "HTTP 200",
+    "status": "PASS"
+  }
+]
